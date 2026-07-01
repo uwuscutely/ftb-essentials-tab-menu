@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.victorthe2nd.ftbetabnamefix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NicknameCommandMixin",
+    "NicknameForCommandMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
